@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+scikit-image
+pillow
+matplotlib
+pandas
+streamlit>=1.50

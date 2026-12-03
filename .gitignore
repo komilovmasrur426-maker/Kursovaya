@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Результаты запуска demo.py
+results.json
+
+# Медицинские данные не публикуем (скачиваются отдельно)
+data/brain_tumor/*
+!data/brain_tumor/README.txt
